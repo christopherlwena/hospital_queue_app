@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69527529413",
+    "project_id": "hospital-queue-system-2026",
+    "storage_bucket": "hospital-queue-system-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69527529413:android:da443b61532479ac0c4dac",
+        "android_client_info": {
+          "package_name": "com.example.hospital_queue_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVwM-qXBwY6SujjRs_sKhVlFyqKGpQ59A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
