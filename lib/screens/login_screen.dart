@@ -1,5 +1,5 @@
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
 import 'register_screen.dart';
@@ -140,7 +140,7 @@ class _LoginScreenState extends State<LoginScreen> {
               ),
             ),
 
-            const SizedBox(height: 10)
+            const SizedBox(height: 10),
 
             TextButton(
               onPressed: () {
@@ -151,7 +151,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                 );
               },
-              child: const Text('Create an Account'),
+              child: const Text('Create an Account')
             ),
           ],
         ),
